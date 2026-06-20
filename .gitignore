@@ -1,0 +1,15 @@
+# Secrets and Environment Variables
+.env
+.env.local
+.env.secret
+
+# Dependencies
+node_modules/
+/build
+
+# Truffle/Hardhat artifacts you don't want tracked if generated outside src
+truffle-config.secret.js
+
+# OS files
+.DS_Store
+Thumbs.db
